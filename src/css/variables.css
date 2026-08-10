@@ -1,0 +1,58 @@
+:root {
+  /* Brand Color Palette - Fresh Whites, Soft Sky Blues, Mint Greens, Deep Slate */
+  --clr-bg-main: #f8fafc;
+  --clr-bg-surface: #ffffff;
+  --clr-bg-alt: #f1f5f9;
+  --clr-bg-dark: #0f172a;
+  
+  --clr-primary: #0ea5e9;
+  --clr-primary-hover: #0284c7;
+  --clr-primary-light: #e0f2fe;
+  
+  --clr-secondary: #10b981;
+  --clr-secondary-hover: #059669;
+  --clr-secondary-light: #d1fae5;
+  
+  --clr-accent: #06b6d4;
+  
+  --clr-text-main: #0f172a;
+  --clr-text-muted: #64748b;
+  --clr-text-light: #94a3b8;
+  --clr-text-white: #ffffff;
+  
+  --clr-border: #e2e8f0;
+  --clr-border-focus: #38bdf8;
+  
+  /* Gradients */
+  --grad-primary: linear-gradient(135deg, #0284c7 0%, #0ea5e9 50%, #10b981 100%);
+  --grad-primary-hover: linear-gradient(135deg, #0369a1 0%, #0284c7 50%, #059669 100%);
+  --grad-subtle: linear-gradient(180deg, #f0f9ff 0%, #f8fafc 100%);
+  --grad-hero-overlay: linear-gradient(135deg, rgba(15, 23, 42, 0.75) 0%, rgba(14, 165, 233, 0.4) 100%);
+  --grad-card-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.9) 0%, rgba(240, 249, 255, 0.7) 100%);
+  
+  /* Typography */
+  --font-heading: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 6px 16px -2px rgba(15, 23, 42, 0.06), 0 2px 6px -1px rgba(15, 23, 42, 0.04);
+  --shadow-lg: 0 16px 32px -4px rgba(15, 23, 42, 0.08), 0 4px 12px -2px rgba(15, 23, 42, 0.04);
+  --shadow-hover: 0 24px 48px -8px rgba(14, 165, 233, 0.22), 0 8px 16px -4px rgba(16, 185, 129, 0.12);
+  --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 24px;
+  --radius-full: 9999px;
+  
+  /* Transitions */
+  --trans-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  --trans-normal: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  --trans-bounce: 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+  
+  /* Layout */
+  --container-max: 1240px;
+  --header-height: 80px;
+}
